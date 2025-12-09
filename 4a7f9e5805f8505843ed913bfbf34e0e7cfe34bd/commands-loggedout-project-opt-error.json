@@ -1,0 +1,938 @@
+{
+  "appdistribution:distribute": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'release-binary-file'\n"
+  },
+  "appdistribution:testers:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "appdistribution:testers:add": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "appdistribution:testers:remove": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "appdistribution:groups:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "appdistribution:groups:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'displayName'\n"
+  },
+  "appdistribution:groups:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'alias'\n"
+  },
+  "appdistribution:testcases:export": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'test-cases-yaml-file'\n"
+  },
+  "appdistribution:testcases:import": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'test-cases-yaml-file'\n"
+  },
+  "apps:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apps:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apps:init": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apps:sdkconfig": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apps:android:sha:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'appId'\n"
+  },
+  "apps:android:sha:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'appId'\n"
+  },
+  "apps:android:sha:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'appId'\n"
+  },
+  "auth:export": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "auth:import": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "crashlytics:symbols:upload": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'symbolFiles'\n"
+  },
+  "crashlytics:mappingfile:generateid": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: set --resource-file <resourceFile> to an Android resource file path, e.g. app/src/main/res/values/crashlytics.xml\n",
+    "stderrData": ""
+  },
+  "crashlytics:mappingfile:upload": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'mappingFile'\n"
+  },
+  "database:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:import": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:instances:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'instanceName'\n"
+  },
+  "database:instances:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "database:profile": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "database:push": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:remove": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:set": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:settings:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:settings:set": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "database:update": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "deploy": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "emulators:exec": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'script'\n"
+  },
+  "emulators:export": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'path'\n"
+  },
+  "emulators:start": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "⚠  emulators: You are not currently authenticated so some features may not work correctly. Please run firebase login to authenticate the CLI.\n\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "experiments:list": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "\u001b[90m┌─────────\u001b[39m\u001b[90m┬────────────────────────────────\u001b[39m\u001b[90m┬─────────────────────────────────────────────────────────────────────────────┐\u001b[39m\n\u001b[90m│\u001b[39m\u001b[33m Enabled \u001b[39m\u001b[90m│\u001b[39m\u001b[33m Name                           \u001b[39m\u001b[90m│\u001b[39m\u001b[33m Description                                                                 \u001b[39m\u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m functionsv2deployoptimizations \u001b[90m│\u001b[39m Optimize deployments of v2 firebase functions                               \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m deletegcfartifacts             \u001b[90m│\u001b[39m Add the functions:deletegcfartifacts command to purge docker build images   \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m webframeworks                  \u001b[90m│\u001b[39m Native support for popular web frameworks                                   \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m pintags                        \u001b[90m│\u001b[39m Adds the pinTag option to Run and Functions rewrites                        \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m apphosting                     \u001b[90m│\u001b[39m Allow CLI option for Frameworks                                             \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m genkit                         \u001b[90m│\u001b[39m Enable Genkit related features.                                             \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m y       \u001b[90m│\u001b[39m mcp                            \u001b[90m│\u001b[39m Adds experimental `firebase mcp` command for running a Firebase MCP server. \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m n       \u001b[90m│\u001b[39m appsinit                       \u001b[90m│\u001b[39m Adds experimental `apps:init` command.                                      \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m n       \u001b[90m│\u001b[39m mcpalpha                       \u001b[90m│\u001b[39m Opt-in to early MCP features before they're widely released.                \u001b[90m│\u001b[39m\n\u001b[90m├─────────\u001b[39m\u001b[90m┼────────────────────────────────\u001b[39m\u001b[90m┼─────────────────────────────────────────────────────────────────────────────┤\u001b[39m\n\u001b[90m│\u001b[39m n       \u001b[90m│\u001b[39m apptesting                     \u001b[90m│\u001b[39m Adds experimental App Testing feature                                       \u001b[90m│\u001b[39m\n\u001b[90m└─────────\u001b[39m\u001b[90m┴────────────────────────────────\u001b[39m\u001b[90m┴─────────────────────────────────────────────────────────────────────────────┘\u001b[39m\n",
+    "stderrData": ""
+  },
+  "experiments:describe": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'experiment'\n"
+  },
+  "experiments:enable": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'experiment'\n"
+  },
+  "experiments:disable": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'experiment'\n"
+  },
+  "ext": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  extensions: list of extensions commands:\n\next:install\nUsage: firebase ext:install [options] [extensionRefOrLocalPath]\n\nadd an extension to firebase.json\n\nOptions:\n  --local      deprecated\n  -f, --force  automatically accept all interactive prompts\n  -h, --help   display help for command\n\next:info\nUsage: firebase ext:info [options] <extensionName>\n\ndisplay information about an extension by name (extensionName@x.y.z for a specific version)\n\nOptions:\n  --markdown  output info in Markdown suitable for constructing a README file\n  -h, --help  display help for command\n\next:list\nUsage: firebase ext:list [options]\n\nlist all the extensions that are installed in your Firebase project\n\nOptions:\n  -h, --help  display help for command\n\next:configure\nUsage: firebase ext:configure [options] <extensionInstanceId>\n\nconfigure an existing extension instance\n\nOptions:\n  -f, --force  automatically accept all interactive prompts\n  --local      deprecated\n  -h, --help   display help for command\n\next:update\nUsage: firebase ext:update [options] <extensionInstanceId> [updateSource]\n\nupdate an existing extension instance to the latest version, or to a specific version if provided\n\nOptions:\n  -f, --force  automatically accept all interactive prompts\n  -h, --help   display help for command\n\next:uninstall\nUsage: firebase ext:uninstall [options] <extensionInstanceId>\n\nuninstall an extension that is installed in your Firebase project by instance ID\n\nOptions:\n  --local      deprecated\n  -f, --force  automatically accept all interactive prompts\n  -h, --help   display help for command\n\next:sdk:install\nUsage: firebase ext:sdk:install [options] <extensionName>\n\nget an SDK for this extension. The SDK will be put in the 'generated' directory\n\nOptions:\n  --codebase <codebase>  specifies a codebase to install the SDK into\n  --force                will overwrite existing sdk files if true\n  -h, --help             display help for command\n\n",
+    "stderrData": ""
+  },
+  "ext:configure": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionInstanceId'\n"
+  },
+  "ext:info": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionName'\n"
+  },
+  "ext:export": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "ext:install": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "ext:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "ext:uninstall": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionInstanceId'\n"
+  },
+  "ext:update": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionInstanceId'\n"
+  },
+  "ext:sdk:install": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionName'\n"
+  },
+  "ext:dev:init": {
+    "code": null,
+    "signal": "SIGINT",
+    "stdoutData": "\u001b[34m?\u001b[39m \u001b[1mIn which language do you want to write the Cloud Functions for your extension?\u001b[22m\n\u001b[36m❯ JavaScript\u001b[39m\n  TypeScript\n\n\u001b[1m↑↓\u001b[22m \u001b[2mnavigate\u001b[22m\u001b[2m • \u001b[22m\u001b[1m⏎\u001b[22m \u001b[2mselect\u001b[22m\u001b[?25l\u001b[23G",
+    "stderrData": ""
+  },
+  "ext:dev:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'publisherId'\n"
+  },
+  "ext:dev:register": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "ext:dev:deprecate": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionRef'\n"
+  },
+  "ext:dev:undeprecate": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionRef'\n"
+  },
+  "ext:dev:upload": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'extensionRef'\n"
+  },
+  "ext:dev:usage": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'publisherId'\n"
+  },
+  "firestore:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:bulkdelete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:indexes": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:locations": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:operations:cancel": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'operationName'\n"
+  },
+  "firestore:operations:describe": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'operationName'\n"
+  },
+  "firestore:operations:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Unable to refresh auth: not yet authenticated.\n",
+    "stderrData": ""
+  },
+  "firestore:databases:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:databases:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:databases:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'database'\n"
+  },
+  "firestore:databases:update": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'database'\n"
+  },
+  "firestore:databases:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'database'\n"
+  },
+  "firestore:databases:restore": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:databases:clone": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'sourceDatabase'\n"
+  },
+  "firestore:backups:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:backups:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backup'\n"
+  },
+  "firestore:backups:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backup'\n"
+  },
+  "firestore:backups:schedules:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:backups:schedules:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "firestore:backups:schedules:update": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backupSchedule'\n"
+  },
+  "firestore:backups:schedules:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backupSchedule'\n"
+  },
+  "functions:config:clone": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:config:export": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:config:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:config:set": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:config:unset": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:log": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:shell": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "functions:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:deletegcfartifacts": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:secrets:access": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'KEY>[@version'\n"
+  },
+  "functions:secrets:destroy": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'KEY>[@version'\n"
+  },
+  "functions:secrets:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'KEY'\n"
+  },
+  "functions:secrets:describe": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'KEY'\n"
+  },
+  "functions:secrets:prune": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "functions:secrets:set": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'KEY'\n"
+  },
+  "functions:artifacts:setpolicy": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "help": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "Usage: firebase [options] [command]\n\nOptions:\n  -V, --version                                                                     output the version number\n  -P, --project <alias_or_project_id>                                               the Firebase project to use for this command\n  --account <email>                                                                 the Google account to use for authorization\n  -j, --json                                                                        output JSON instead of text, also triggers non-interactive mode\n  --token <token>                                                                   DEPRECATED - will be removed in a future major version - supply an auth token for this command\n  --non-interactive                                                                 error out of the command instead of waiting for prompts\n  -i, --interactive                                                                 force prompts to be displayed\n  --debug                                                                           print verbose debug output and keep a debug log file\n  -c, --config <path>                                                               path to the firebase.json file to use for configuration\n  -h, --help                                                                        display help for command\n\nCommands:\n  appdistribution:distribute [options] <release-binary-file>                        upload a release binary and optionally distribute it to testers and run automated tests\n  appdistribution:testers:list [group]                                              list testers in project\n  appdistribution:testers:add [options] [emails...]                                 add testers to project (and App Distribution group, if specified via flag)\n  appdistribution:testers:remove [options] [emails...]                              remove testers from a project (or App Distribution group, if specified via flag)\n  appdistribution:groups:list|appdistribution:group:list                            list App Distribution groups\n  appdistribution:groups:create|appdistribution:group:create <displayName> [alias]  create an App Distribution group\n  appdistribution:groups:delete|appdistribution:group:delete <alias>                delete an App Distribution group\n  appdistribution:testcases:export [options] <test-cases-yaml-file>                 export test cases as a YAML file\n  appdistribution:testcases:import [options] <test-cases-yaml-file>                 import test cases from YAML file\n  apps:create [options] [platform] [displayName]                                    create a new Firebase app. [platform] can be IOS, ANDROID or WEB (case insensitive)\n  apps:list [platform]                                                              list the registered apps of a Firebase project. Optionally filter apps by [platform]: IOS, ANDROID or WEB (case insensitive)\n  apps:init [options] [platform] [appId]                                            automatically download and create config of a Firebase app\n  apps:sdkconfig [options] [platform] [appId]                                       print the Google Services config of a Firebase app. [platform] can be IOS, ANDROID or WEB (case insensitive)\n  apps:android:sha:list <appId>                                                     list the SHA certificate hashes for a given app id\n  apps:android:sha:create <appId> <shaHash>                                         add a SHA certificate hash for a given app id\n  apps:android:sha:delete <appId> <shaId>                                           delete a SHA certificate hash for a given app id\n  auth:export [options] [dataFile]                                                  export accounts from your Firebase project into a data file\n  auth:import [options] [dataFile]                                                  import users into your Firebase project from a data file (.csv or .json)\n  crashlytics:symbols:upload [options] <symbolFiles...>                             upload symbols for native code, to symbolicate stack traces\n  crashlytics:mappingfile:generateid [options]                                      generate a mapping file id and write it to an Android resource file, which will be built into the app\n  crashlytics:mappingfile:upload [options] <mappingFile>                            upload a ProGuard/R8-compatible mapping file to deobfuscate stack traces\n  database:get [options] <path>                                                     fetch and print JSON data at the specified path\n  database:import [options] <path> [infile]                                         non-atomically import the contents of a JSON file to the specified path in Realtime Database\n  database:instances:create [options] <instanceName>                                create a Realtime Database instance\n  database:instances:list [options]                                                 list realtime database instances, optionally filtered by a specified location\n  database:profile [options]                                                        profile the Realtime Database and generate a usage report\n  database:push [options] <path> [infile]                                           add a new JSON object to a list of data in your Firebase\n  database:remove [options] <path>                                                  remove data from your Firebase at the specified path\n  database:set [options] <path> [infile]                                            store JSON data at the specified path via STDIN, arg, or file\n  database:settings:get [options] <path>                                            read the realtime database setting at path\n  database:settings:set [options] <path> <value>                                    set the Realtime Database setting at path\n  database:update [options] <path> [infile]                                         update some of the keys for the defined path in your Realtime Database\n  deploy [options]                                                                  deploy code and assets to your Firebase project\n  emulators:exec [options] <script>                                                 start the local Firebase emulators, run a test script, then shut down the emulators\n  emulators:export [options] <path>                                                 export data from running emulators\n  emulators:start [options]                                                         start the local Firebase emulators\n  experiments:list                                                                  list all experiments, along with a description of each experiment and whether it is currently enabled\n  experiments:describe <experiment>                                                 describe what an experiment does when enabled\n  experiments:enable <experiment>                                                   enable an experiment on this machine\n  experiments:disable <experiment>                                                  disable an experiment on this machine\n  ext                                                                               display information on how to use ext commands and extensions installed to your project\n  ext:configure [options] <extensionInstanceId>                                     configure an existing extension instance\n  ext:info [options] <extensionName>                                                display information about an extension by name (extensionName@x.y.z for a specific version)\n  ext:export [options]                                                              export all Extension instances installed on a project to a local Firebase directory\n  ext:install [options] [extensionRefOrLocalPath]                                   add an extension to firebase.json\n  ext:list                                                                          list all the extensions that are installed in your Firebase project\n  ext:uninstall [options] <extensionInstanceId>                                     uninstall an extension that is installed in your Firebase project by instance ID\n  ext:update [options] <extensionInstanceId> [updateSource]                         update an existing extension instance to the latest version, or to a specific version if provided\n  ext:sdk:install [options] <extensionName>                                         get an SDK for this extension. The SDK will be put in the 'generated' directory\n  ext:dev:init                                                                      initialize files for writing an extension in the current directory\n  ext:dev:list <publisherId>                                                        list all extensions uploaded under publisher ID\n  ext:dev:register                                                                  register a publisher ID; run this before publishing your first extension\n  ext:dev:deprecate [options] <extensionRef> [versionPredicate]                     deprecate extension versions that match the version predicate\n  ext:dev:undeprecate <extensionRef> <versionPredicate>                             undeprecate extension versions that match the version predicate\n  ext:dev:upload [options] <extensionRef>                                           upload a new version of an extension\n  ext:dev:usage <publisherId>                                                       get usage statistics for an extension\n  firestore:delete [options] [path]                                                 delete data from a Cloud Firestore database\n  firestore:bulkdelete [options]                                                    managed bulk delete service to delete data from one or more collection groups\n  firestore:indexes [options]                                                       list indexes in a Cloud Firestore database\n  firestore:locations                                                               list possible locations for your Cloud Firestore database\n  firestore:operations:cancel [options] <operationName>                             cancels a long-running Cloud Firestore admin operation\n  firestore:operations:describe [options] <operationName>                           retrieves information about a Cloud Firestore admin operation\n  firestore:operations:list [options]                                               list pending Cloud Firestore admin operations and their status\n  firestore:databases:list                                                          list the Cloud Firestore databases on your project\n  firestore:databases:get [database]                                                get information about a Cloud Firestore database\n  firestore:databases:create [options] <database>                                   create a database in your Firebase project\n  firestore:databases:update [options] <database>                                   update a database in your Firebase project. Must specify at least one property to update\n  firestore:databases:delete [options] <database>                                   delete a database in your Cloud Firestore project\n  firestore:databases:restore [options]                                             restore a Firestore database from a backup\n  firestore:databases:clone [options] <sourceDatabase> <targetDatabase>             clone one Firestore database to another\n  firestore:backups:list [options]                                                  list all Cloud Firestore backups in a given location\n  firestore:backups:get <backup>                                                    get a Cloud Firestore database backup\n  firestore:backups:delete [options] <backup>                                       delete a backup under your Cloud Firestore database\n  firestore:backups:schedules:list [options]                                        list backup schedules under your Cloud Firestore database\n  firestore:backups:schedules:create [options]                                      create a backup schedule under your Cloud Firestore database\n  firestore:backups:schedules:update [options] <backupSchedule>                     update a backup schedule under your Cloud Firestore database\n  firestore:backups:schedules:delete [options] <backupSchedule>                     delete a backup schedule under your Cloud Firestore database\n  functions:config:clone [options]                                                  clone environment config from another project\n  functions:config:export                                                           export environment config as environment variables in dotenv format\n  functions:config:get [path]                                                       fetch environment config stored at the given path\n  functions:config:set [values...]                                                  set environment config with key=value syntax\n  functions:config:unset [keys...]                                                  unset environment config at the specified path(s)\n  functions:delete [options] [filters...]                                           delete one or more Cloud Functions by name or group name.\n  functions:log [options]                                                           read logs from deployed functions\n  functions:shell [options]                                                         launch full Node shell with emulated functions\n  functions:list                                                                    list all deployed functions in your Firebase project\n  functions:deletegcfartifacts [options]                                            deletes all artifacts created by Google Cloud Functions on Google Container Registry\n  functions:secrets:access <KEY>[@version>                                          access secret value given secret and its version. Defaults to accessing the latest version\n  functions:secrets:destroy [options] <KEY>[@version>                               destroy a secret. Defaults to destroying the latest version\n  functions:secrets:get <KEY>                                                       get metadata for secret and its versions\n  functions:secrets:describe <KEY>                                                  get metadata for secret and its versions. Alias for functions:secrets:get to align with gcloud\n  functions:secrets:prune [options]                                                 destroy unused secrets\n  functions:secrets:set [options] <KEY>                                             create or update a secret for use in Cloud Functions for Firebase\n  functions:artifacts:setpolicy [options]                                           set up a cleanup policy for Cloud Run functions container images in Artifact Registry to automatically delete old function images\n  help [command]                                                                    display help information\n  hosting:channel:create [options] [channelId]                                      create a Firebase Hosting channel\n  hosting:channel:delete [options] <channelId>                                      delete a Firebase Hosting channel\n  hosting:channel:deploy [options] [channelId]                                      deploy to a specific Firebase Hosting channel\n  hosting:channel:list [options]                                                    list all Firebase Hosting channels for your project\n  hosting:channel:open [options] [channelId]                                        opens the URL for a Firebase Hosting channel\n  hosting:clone <source> <targetChannel>                                            clone a version from one site to another\n  hosting:disable [options]                                                         stop serving web traffic to your Firebase Hosting site\n  hosting:sites:create [options] [siteId]                                           create a Firebase Hosting site\n  hosting:sites:delete [options] <siteId>                                           delete a Firebase Hosting site\n  hosting:sites:get <siteId>                                                        print info about a Firebase Hosting site\n  hosting:sites:list                                                                list Firebase Hosting sites\n  init [feature]                                                                    interactively configure the current directory as a Firebase project directory\n  apphosting:backends:list                                                          list Firebase App Hosting backends\n  apphosting:backends:create [options]                                              create a Firebase App Hosting backend\n  apphosting:backends:get <backend>                                                 print info about a Firebase App Hosting backend\n  apphosting:backends:delete [options] <backend>                                    delete a Firebase App Hosting backend\n  apphosting:secrets:set [options] <secretName>                                     create or update a secret for use in Firebase App Hosting\n  apphosting:secrets:grantaccess [options] <secretNames>                            Grant service accounts, users, or groups permissions to the provided secret(s). Can pass one or more secrets, separated by a comma\n  apphosting:secrets:describe <secretName>                                          get metadata for secret and its versions\n  apphosting:secrets:access <secretName[@version]>                                  access secret value given secret and its version. Defaults to accessing the latest version\n  apphosting:rollouts:create [options] <backendId>                                  create a rollout using a build for an App Hosting backend\n  login [options]                                                                   log the CLI into Firebase\n  login:add [options] [email]                                                       authorize the CLI for an additional account\n  login:ci [options]                                                                generate an access token for use in non-interactive environments\n  login:list                                                                        list authorized CLI accounts\n  login:use <email>                                                                 set the default account to use for this project directory or the global default account if not in a Firebase project directory\n  logout [email]                                                                    log the CLI out of Firebase\n  mcp|experimental:mcp                                                              Run the multi-modal conversational platform (MCP) server.\n  open [link]                                                                       quickly open a browser to relevant project resources\n  projects:addfirebase [projectId]                                                  add Firebase resources to a Google Cloud Platform project\n  projects:create [options] [projectId]                                             creates a new Google Cloud Platform project, then adds Firebase resources to the project\n  projects:list                                                                     list all Firebase projects you have access to\n  remoteconfig:get [options]                                                        get a Firebase project's Remote Config template\n  remoteconfig:rollback [options]                                                   roll back a project's published Remote Config template to the one specified by the provided version number\n  remoteconfig:versions:list [options]                                              get a list of Remote Config template versions that have been published for a Firebase project\n  remoteconfig:rollouts:get <rolloutId>                                             get a Remote Config rollout\n  remoteconfig:rollouts:list [options]                                              get a list of Remote Config rollouts.\n  remoteconfig:rollouts:delete <rolloutId>                                          delete a Remote Config rollout.\n  remoteconfig:experiments:get <experimentId>                                       get a Remote Config experiment.\n  remoteconfig:experiments:list [options]                                           get a list of Remote Config experiments\n  remoteconfig:experiments:delete <experimentId>                                    delete a Remote Config experiment.\n  serve [options]                                                                   start a local server for your static assets\n  setup:emulators:database                                                          download the database emulator\n  setup:emulators:firestore                                                         download the firestore emulator\n  setup:emulators:pubsub                                                            download the pubsub emulator\n  setup:emulators:storage                                                           download the storage emulator\n  setup:emulators:ui                                                                download the ui emulator\n  setup:emulators:dataconnect                                                       download the dataconnect emulator\n  dataconnect:execute [options] [file] [operationName]                              execute a Data Connect query or mutation. If FIREBASE_DATACONNECT_EMULATOR_HOST is set (such as during 'firebase emulator:exec', executes against the emulator instead.\n  dataconnect:services:list                                                         list all deployed Data Connect services\n  dataconnect:sql:diff [serviceId]                                                  display the differences between a local Data Connect schema and your CloudSQL database's current schema\n  dataconnect:sql:setup [serviceId]                                                 set up your CloudSQL database\n  dataconnect:sql:migrate [options] [serviceId]                                     migrate your CloudSQL database's schema to match your local Data Connect schema\n  dataconnect:sql:grant [options] [serviceId]                                       grants the SQL role <role> to the provided user or service account <email>\n  dataconnect:sql:shell [serviceId]                                                 start a shell connected directly to your Data Connect service's linked CloudSQL instance\n  dataconnect:sdk:generate [options]                                                generate typed SDKs for your Data Connect connectors\n  target [type]                                                                     display configured deploy targets for the current project\n  target:apply <type> <name> <resources...>                                         apply a deploy target to a resource\n  target:clear <type> <target>                                                      clear all resources from a named resource target\n  target:remove <type> <resource>                                                   remove a resource target\n  use [options] [alias_or_project_id]                                               set an active Firebase project for your working directory\n\n  To get help with a specific command, type firebase help [command_name]\n\n Privacy Policy: https://firebase.google.com/support/privacy\n\n",
+    "stderrData": ""
+  },
+  "hosting:channel:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "hosting:channel:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'channelId'\n"
+  },
+  "hosting:channel:deploy": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "hosting:channel:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "hosting:channel:open": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "hosting:clone": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'source'\n"
+  },
+  "hosting:disable": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "hosting:sites:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "hosting:sites:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'siteId'\n"
+  },
+  "hosting:sites:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'siteId'\n"
+  },
+  "hosting:sites:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "init": {
+    "code": null,
+    "signal": "SIGINT",
+    "stdoutData": "\n     ######## #### ########  ######## ########     ###     ######  ########\n     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##\n     ######    ##  ########  ######   ########  #########  ######  ######\n     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##\n     ##       #### ##     ## ######## ########  ##     ##  ######  ########\n\nYou're about to initialize a Firebase project in this directory:\n\n  /Users/alejandromarco/Desktop/firebase-tools/breaking-firebase-tools-15/4a7f9e5805f8505843ed913bfbf34e0e7cfe34bd\n\n\u001b[34m?\u001b[39m \u001b[1mWhich Firebase features do you want to set up for this directory? Press Space \u001b[22m\n\u001b[1mto select features, then Enter to confirm your choices.\u001b[22m\n\u001b[36m❯◯ Data Connect: Set up a Firebase Data Connect service\u001b[39m\n ◯ Firestore: Configure security rules and indexes files for Firestore\n ◯ Genkit: Setup a new Genkit project with Firebase\n ◯ Functions: Configure a Cloud Functions directory and its files\n ◯ App Hosting: Set up deployments for full-stack web apps (supports server-side\n rendering)\n ◯ Hosting: Set up deployments for static web apps\n\n\u001b[1m↑↓\u001b[22m \u001b[2mnavigate\u001b[22m\u001b[2m • \u001b[22m\u001b[1mspace\u001b[22m \u001b[2mselect\u001b[22m\u001b[2m • \u001b[22m\u001b[1ma\u001b[22m \u001b[2mall\u001b[22m\u001b[2m • \u001b[22m\u001b[1mi\u001b[22m \u001b[2minvert\u001b[22m\u001b[2m • \u001b[22m\u001b[1m⏎\u001b[22m \u001b[2msubmit\u001b[22m\u001b[?25l\u001b[57G",
+    "stderrData": ""
+  },
+  "apphosting:backends:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apphosting:backends:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "apphosting:backends:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backend'\n"
+  },
+  "apphosting:backends:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backend'\n"
+  },
+  "apphosting:secrets:set": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'secretName'\n"
+  },
+  "apphosting:secrets:grantaccess": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'secretNames'\n"
+  },
+  "apphosting:secrets:describe": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'secretName'\n"
+  },
+  "apphosting:secrets:access": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'secretName[@version]'\n"
+  },
+  "apphosting:rollouts:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'backendId'\n"
+  },
+  "login": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Cannot run login in non-interactive mode. See login:ci to generate a token for use in non-interactive environments.\n",
+    "stderrData": ""
+  },
+  "login:add": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Cannot run \"login:add\" in non-interactive mode.\n",
+    "stderrData": ""
+  },
+  "login:ci": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Cannot run login:ci in non-interactive mode.\n",
+    "stderrData": ""
+  },
+  "login:list": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "⚠  No authorized accounts, run \"firebase login\"\n",
+    "stderrData": ""
+  },
+  "login:use": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'email'\n"
+  },
+  "logout": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "No need to logout, not logged in\n",
+    "stderrData": ""
+  },
+  "mcp": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "node:internal/util/parse_args/parse_args:107\n      throw new ERR_PARSE_ARGS_UNKNOWN_OPTION(\n            ^\n\nTypeError [ERR_PARSE_ARGS_UNKNOWN_OPTION]: Unknown option '--project'. To specify a positional argument starting with a '-', place it at the end of the command after '--', as in '-- \"--project\"\n    at checkOptionUsage (node:internal/util/parse_args/parse_args:107:13)\n    at node:internal/util/parse_args/parse_args:381:9\n    at Array.forEach (<anonymous>)\n    at parseArgs (node:internal/util/parse_args/parse_args:378:3)\n    at mcp (/usr/local/lib/node_modules/firebase-tools/lib/bin/mcp.js:26:45)\n    at Object.<anonymous> (/usr/local/lib/node_modules/firebase-tools/lib/bin/firebase.js:13:5)\n    at Module._compile (node:internal/modules/cjs/loader:1730:14)\n    at Object..js (node:internal/modules/cjs/loader:1895:10)\n    at Module.load (node:internal/modules/cjs/loader:1465:32)\n    at Function._load (node:internal/modules/cjs/loader:1282:12) {\n  code: 'ERR_PARSE_ARGS_UNKNOWN_OPTION'\n}\n\nNode.js v22.17.1\n"
+  },
+  "open": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "projects:addfirebase": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "projects:create": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "projects:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:rollback": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:versions:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:rollouts:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'rolloutId'\n"
+  },
+  "remoteconfig:rollouts:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:rollouts:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'rolloutId'\n"
+  },
+  "remoteconfig:experiments:get": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'experimentId'\n"
+  },
+  "remoteconfig:experiments:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "remoteconfig:experiments:delete": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'experimentId'\n"
+  },
+  "serve": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "setup:emulators:database": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  database: downloading firebase-database-emulator-v4.11.2.jar...\n",
+    "stderrData": "\n"
+  },
+  "setup:emulators:firestore": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  firestore: downloading cloud-firestore-emulator-v1.19.8.jar...\n",
+    "stderrData": "\n"
+  },
+  "setup:emulators:pubsub": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  pubsub: downloading pubsub-emulator-0.8.17.zip...\ni  pubsub: Removing outdated emulator files: pubsub-emulator-0.8.14\ni  pubsub: Removing outdated emulator files: pubsub-emulator-0.8.14.zip\n",
+    "stderrData": "\n"
+  },
+  "setup:emulators:storage": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  storage: downloading cloud-storage-rules-runtime-v1.1.3.jar...\n",
+    "stderrData": "\n"
+  },
+  "setup:emulators:ui": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  ui: downloading ui-v1.15.0.zip...\n",
+    "stderrData": "\n"
+  },
+  "setup:emulators:dataconnect": {
+    "code": 0,
+    "signal": null,
+    "stdoutData": "i  dataconnect: downloading dataconnect-emulator-2.17.3...\ni  dataconnect: Removing outdated emulator files: dataconnect-emulator-2.15.0\nNot currently in a Firebase project directory. Run this command from a project directory to configure the Data Connect emulator.\n",
+    "stderrData": "\n"
+  },
+  "dataconnect:execute": {
+    "code": null,
+    "signal": "SIGINT",
+    "stdoutData": "",
+    "stderrData": ""
+  },
+  "dataconnect:services:list": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sql:diff": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sql:setup": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sql:migrate": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sql:grant": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sql:shell": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  },
+  "dataconnect:sdk:generate": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: No dataconnect project directory found. Please run firebase init dataconnect to set it up first.\n",
+    "stderrData": ""
+  },
+  "target": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Not in a Firebase app directory (could not locate firebase.json)\n",
+    "stderrData": ""
+  },
+  "target:apply": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'type'\n"
+  },
+  "target:clear": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'type'\n"
+  },
+  "target:remove": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "",
+    "stderrData": "error: missing required argument 'type'\n"
+  },
+  "use": {
+    "code": 1,
+    "signal": null,
+    "stdoutData": "\nError: Failed to authenticate, have you run firebase login?\n",
+    "stderrData": ""
+  }
+}

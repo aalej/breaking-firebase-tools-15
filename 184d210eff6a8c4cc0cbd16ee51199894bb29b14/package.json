@@ -1,0 +1,16 @@
+{
+  "name": "184d210eff6a8c4cc0cbd16ee51199894bb29b14",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:enabled": "jest enabled-experiment.test.js",
+    "test:disabled": "jest disabled-experiment.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}

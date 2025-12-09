@@ -1,0 +1,19 @@
+{
+  "name": "2ef8874ff4ee93b0752b2ee0013f834aede686d6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore \"npx mocha test/firestore.spec.js --timeout 10000\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@firebase/rules-unit-testing": "^5.0.0",
+    "chai": "^6.2.1",
+    "firebase": "^12.6.0",
+    "mocha": "^11.7.5"
+  }
+}

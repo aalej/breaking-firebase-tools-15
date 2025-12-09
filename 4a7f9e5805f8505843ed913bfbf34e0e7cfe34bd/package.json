@@ -1,0 +1,16 @@
+{
+  "name": "4a7f9e5805f8505843ed913bfbf34e0e7cfe34bd",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test:loading-commands": "jest command.test.js",
+    "test:basic-error-output": "jest commands-loggedout-project-opt-error.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
