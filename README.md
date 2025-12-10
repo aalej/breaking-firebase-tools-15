@@ -167,7 +167,7 @@ Options:
 
 feat: remove obsolete parseTriggers fallback (#9521)
 
-### 0df2301bb2a7ffef317af9798164f3964ef2cb7c - ongoing
+### 0df2301bb2a7ffef317af9798164f3964ef2cb7c - working
 
 BREAKING: Enforce strict timeout validation for functions (#9540)
 
