@@ -163,9 +163,44 @@ Options:
   -h, --help             display help for command
 ```
 
-### bf3307375475aab7bc29c2dd12a504bf2fce6b30 - pending
+### bf3307375475aab7bc29c2dd12a504bf2fce6b30 - working
 
 feat: remove obsolete parseTriggers fallback (#9521)
+
+<details>
+  <summary>using `firebase-functions@3.20.0`</summary>
+
+```
+
+```
+
+</details>
+
+<details>
+  <summary>using `firebase-functions@3.19.0`</summary>
+
+```
+functions@ /Users/alejandromarco/Desktop/firebase-tools/breaking-firebase-tools-15/bf3307375475aab7bc29c2dd12a504bf2fce6b30/functions
+└── firebase-functions@3.19.0
+
+alejandromarco-macbookpro2:functions alejandromarco$ firebase deploy
+
+=== Deploying to 'PROJECT_ID'...
+
+i  deploying functions
+i  functions: preparing codebase default for deployment
+i  functions: ensuring required API cloudfunctions.googleapis.com is enabled...
+i  functions: ensuring required API cloudbuild.googleapis.com is enabled...
+i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled...
+⚠  functions: You must have a firebase-functions version that is at least 3.20.0. Please run npm i --save firebase-functions@latest in the functions folder.
+⚠  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory.
+⚠  functions: Please note that there will be breaking changes when you upgrade.
+i  functions: Loading and analyzing source code for codebase default to determine what to deploy
+
+Error: You are using an old version of firebase-functions SDK (3.19.0). Please update firebase-functions SDK to >=3.20.0
+```
+
+</details>
 
 ### 0df2301bb2a7ffef317af9798164f3964ef2cb7c - working
 
@@ -176,7 +211,7 @@ Change enforces the ff:
 - v2 http function = 3600
   - OK
 - v2 task queue functions max timeout = 1800
-  - Ongoing
+  - OK
 - v2 scheduled functions max timeout = 1800
   - OK
 - v2 event triggered functions max timeout = 540
@@ -207,30 +242,6 @@ fails with
 Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
 
         v2-functions:v2OnRequest(us-central1): 3601s (limit: 3600s)
-```
-
-</details>
-
-<details>
-  <summary>v2 task queue functions max timeout = 1800</summary>
-
-```js
-const { onTaskDispatched } = require("firebase-functions/tasks");
-
-exports.v2OnTaskDispatched = onTaskDispatched(
-  {
-    timeoutSeconds: 1801,
-  },
-  async (req) => {}
-);
-```
-
-fails with
-
-```
-Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
-
-        v2-functions:v2OnTaskDispatched(us-central1): 1801s (limit: 1800s)
 ```
 
 </details>
