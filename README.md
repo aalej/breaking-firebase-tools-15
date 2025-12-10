@@ -167,29 +167,152 @@ Options:
 
 feat: remove obsolete parseTriggers fallback (#9521)
 
-### 0df2301bb2a7ffef317af9798164f3964ef2cb7c - pending
+### 0df2301bb2a7ffef317af9798164f3964ef2cb7c - ongoing
 
 BREAKING: Enforce strict timeout validation for functions (#9540)
 
 Change enforces the ff:
 
 - v2 http function = 3600
+  - OK
 - v2 task queue functions max timeout = 1800
+  - Ongoing
 - v2 scheduled functions max timeout = 1800
+  - OK
 - v2 event triggered functions max timeout = 540
+  - OK
 - v1 functions max timeout = 540
+  - BUG?: The error seems to be caught early on in the firebase-functions sdk
+  - IMO, not really a bug since we're still cathing the error
 
 <details>
-  <summary>v2 event triggered functions max timeout = 540</summary>
+  <summary>v2 http function = 3600</summary>
 
 ```js
+const { onRequest } = require("firebase-functions/https");
 
+exports.v2OnRequest = onRequest(
+  {
+    timeoutSeconds: 3601,
+  },
+  (req, res) => {
+    res.send("Hello world!");
+  }
+);
 ```
 
 fails with
 
 ```
+Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
 
+        v2-functions:v2OnRequest(us-central1): 3601s (limit: 3600s)
+```
+
+</details>
+
+<details>
+  <summary>v2 task queue functions max timeout = 1800</summary>
+
+```js
+const { onTaskDispatched } = require("firebase-functions/tasks");
+
+exports.v2OnTaskDispatched = onTaskDispatched(
+  {
+    timeoutSeconds: 1801,
+  },
+  async (req) => {}
+);
+```
+
+fails with
+
+```
+Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
+
+        v2-functions:v2OnTaskDispatched(us-central1): 1801s (limit: 1800s)
+```
+
+</details>
+
+<details>
+  <summary>v2 task queue functions max timeout = 1800</summary>
+
+```js
+const { onTaskDispatched } = require("firebase-functions/tasks");
+
+exports.v2OnTaskDispatched = onTaskDispatched(
+  {
+    timeoutSeconds: 1801,
+  },
+  async (req) => {}
+);
+```
+
+fails with
+
+```
+Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
+
+        v2-functions:v2OnTaskDispatched(us-central1): 1801s (limit: 1800s)
+```
+
+</details>
+
+<details>
+  <summary>v2 scheduled functions max timeout = 1800</summary>
+
+```js
+const { onSchedule } = require("firebase-functions/scheduler");
+
+exports.v2OnSchedule = onSchedule(
+  {
+    schedule: "every day 00:00",
+    timeoutSeconds: 1801,
+  },
+  (event) => {
+    console.log("--- event data");
+    console.log(event.params.docId);
+    console.log(event.data.data());
+  }
+);
+```
+
+fails with
+
+```
+Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
+
+        v2-functions:v2OnSchedule(us-central1): 1801s (limit: 1800s)
+```
+
+</details>
+
+<details>
+  <summary>v2 event triggered functions max timeout = 540</summary>
+
+```js
+const { onDocumentCreated } = require("firebase-functions/firestore");
+
+exports.v2FirestoreonDocumentCreated = onDocumentCreated(
+  {
+    document: "test_col/{docId}",
+    timeoutSeconds: 541,
+  },
+  (event) => {
+    console.log("--- event data");
+    console.log(event.params.docId);
+    console.log(event.data.data());
+  }
+);
+```
+
+fails with
+
+```
+Error: The following functions have timeouts that exceed the maximum allowed for their trigger type:
+
+        v2-functions:v2FirestoreonDocumentCreated(us-central1): 541s (limit: 540s)
 ```
 
 </details>
